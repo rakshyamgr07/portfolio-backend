@@ -15,6 +15,12 @@ async function submitContact(req, res) {
             message,
             subject
         });
+        await sendMail({
+            name,
+            email,
+            subject,
+            message,
+        });
         return res.status(200).json({
             success: true,
             message: "sent successfully",
@@ -27,4 +33,4 @@ async function submitContact(req, res) {
         });
     }
 }
-module.exports = {submitContact}
+module.exports = { submitContact }
