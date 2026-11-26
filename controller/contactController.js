@@ -1,5 +1,6 @@
 const express = require("express")
 const Contact = require("../model/contactSchema")
+const sendMail = require("../utils/sendEmail")
 
 async function submitContact(req, res) {
     try {
