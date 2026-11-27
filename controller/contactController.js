@@ -39,7 +39,7 @@
 // }
 // module.exports = { submitContact }
 const Contact = require("../model/contactSchema");
-const sendMail = require("../utils/sendMail");
+const {sendMail} = require("../utils/sendMail");
 
 async function submitContact(req, res) {
     try {
